@@ -51,7 +51,8 @@ registrationbtn.addEventListener("click", function () {
       phonenumber: phonenumber.value,
       address: address.value
     }
-    alert("Registration Successful!" + `patient ID : ${detailobj.patientId}` );
+    
+    alert(`Registration Successful!... patient ID : p10${ arraydetailstore.length + 1}` );
     arraydetailstore.push(detailobj);
     localStorage.setItem('patientDetails', JSON.stringify(arraydetailstore));
     window.location.href = "landingPage.html";
@@ -66,3 +67,4 @@ function validPhone(event) {
 }
 
    
+
