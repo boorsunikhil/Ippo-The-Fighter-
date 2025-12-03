@@ -1,0 +1,586 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tests</title>
+    <link rel="icon" type="image/x-icon" href="./logo/favicon.ico">
+    <link rel="stylesheet" href="registration.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+            color: #333333;
+            background-image: url('backgroundimg.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            background-color: rgba(0, 0, 0, 0.5);
+            background-blend-mode: darken;
+            scroll-behavior:smooth;
+        }
+
+        #navbar {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            background-color: #09111A;
+            width: 100%;
+            height: 60px;
+            color: antiquewhite;
+            justify-content: space-around;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            position: relative;
+        }
+
+        #navbar div {
+            cursor: pointer;
+            padding: 0 10px;
+            transition: color 0.2s ease-in-out, transform 0.2s ease;
+        }
+
+        #navbar div:hover {
+            color: #249c7e;
+            transform: translateY(-2px);
+        }
+
+        .tests {
+            max-width: 650px;
+            width: 90%;
+            margin: 10px auto;
+            padding: 15px 40px;
+            border-radius: 8px;
+            background-color: #1A1A1D;
+            border: 1px solid rgba(0, 255, 192, 0.4);
+            color: #F0F0F0;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(0, 255, 192, 0.6);
+            font-size: 1.05em;
+            line-height: 1.6;
+            animation: cardanimation 1s ease-out both;
+            transition: all 0.5s ease-in-out;
+        }
+
+        @keyframes cardanimation {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .tests:hover {
+            max-width: 780px;
+            width: 95%;
+            font-size: 1.10rem;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #00C896, #00FFC0);
+            color: #09111A;
+            box-shadow: 0 10px 30px rgba(44, 204, 164, 0.8);
+            transform: translateZ(-10px);
+        }
+
+        @media (max-width: 490px) {
+            #navbar {
+                flex-direction: column;
+                height: auto;
+                padding: 10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body id="main-body">
+    <div id="navbar">
+        <div><img src="small-logo.png" alt="logo" height="60px" width="100px" id="logo-dash"></div>
+        <div id="Appointment">New Appointment</div>
+        <div id="Management">Management</div>
+        <div id="Tests">Tests</div>
+        <div id="Registration">Registration</div>
+        <div id="Logout">Logout</div>
+    </div>
+    <div id="testList" style="display:flex;flex-direction:column;gap:15px;padding:20px;">
+        <div style="text-align:center;color:#09111A;text-shadow:2px 2px 4px #00FFC0;font-size:1.10rem;line-height:1.8;">
+            <h1>AVAILABLE TESTS</h1>
+        </div>
+        <div class="tests">
+            <h2>Blood Test</h2>
+            <h3>Operated by LabCorp</h3>
+            <p>A comprehensive blood test to analyze various health parameters.</p>
+            <h4>Price: $50</h4>
+        </div>
+        <div class="tests">
+            <h2>X-Ray</h2>
+            <h3>Operated by Radiology Inc.</h3>
+            <p>High-quality X-Ray imaging for accurate diagnosis of bone and joint conditions.</p>
+            <h4>Price: $100</h4>
+        </div>
+        <div class="tests">
+            <h2>MRI Scan</h2>
+            <h3>Operated by Imaging Solutions</h3>
+            <p>Advanced MRI scanning for detailed images of organs and tissues.</p>
+            <h4>Price: $500</h4>
+        </div>
+        <div class="tests">
+            <h2>COVID-19 Test</h2>
+            <h3>Operated by HealthFirst Labs</h3>
+            <p>Rapid and accurate testing for COVID-19 infection.</p>
+            <h4>Price: $75</h4>
+        </div>
+        <div class="tests">
+            <h2>Cholesterol Test</h2>
+            <h3>Operated by Wellness Labs</h3>
+            <p>Comprehensive cholesterol screening to assess heart health.</p>
+            <h4>Price: $40</h4>
+        </div>
+        <div class="tests">
+            <h2>Thyroid Function Test</h2>
+            <h3>Operated by Endocrine Labs</h3>
+            <p>Evaluation of thyroid hormone levels to diagnose thyroid disorders.</p>
+            <h4>Price: $60</h4>
+        </div>
+        <div class="tests">
+            <h2>Urine Analysis</h2>
+            <h3>Operated by Diagnostic Labs</h3>
+            <p>Comprehensive urine analysis to detect various health conditions.</p>
+            <h4>Price: $30</h4>
+        </div>
+        <div class="tests">
+            <h2>Liver Function Test</h2>
+            <h3>Operated by Hepato Labs</h3>
+            <p>Assessment of liver health through a series of blood tests.</p>
+            <h4>Price: $70</h4>
+        </div>
+        <div class="tests">
+            <h2>Kidney Function Test</h2>
+            <h3>Operated by Nephro Labs</h3>
+            <p>Evaluation of kidney function through blood and urine tests.</p>
+            <h4>Price: $80</h4>
+        </div>
+        <div class="tests">
+            <h2>Allergy Test</h2>
+            <h3>Operated by Allergy Care</h3>
+            <p>Comprehensive testing to identify specific allergens causing reactions.</p>
+            <h4>Price: $120</h4>
+        </div>
+        <div class="tests">
+            <h2>Vitamin D Test</h2>
+            <h3>Operated by Nutri Labs</h3>
+            <p>Measurement of vitamin D levels to assess deficiency or sufficiency.</p>
+            <h4>Price: $45</h4>
+        </div>
+    </div>
+    <script>
+        const navItems = {
+            Appointment: "appointment.html",
+            Management: "management.html",
+            Tests: "tests.html",
+            Registration: "registration.html",
+            Logout: "index.html"
+        };
+
+        document.getElementById("logo-dash").addEventListener("click", () => {
+            window.location.href = "landingPage.html";
+        });
+
+        Object.entries(navItems).forEach(([id, href]) => {
+            const element = document.getElementById(id);
+            if (element) {
+                element.addEventListener("click", () => {
+                    window.location.href = href;
+                });
+            }
+        });
+    </script>
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tests</title>
+    <link rel="icon" type="image/x-icon" href="./logo/favicon.ico">
+    <link rel="stylesheet" href="registration.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        /* Color Variables based on request */
+        :root {
+            --accent-color: rgba(44, 204, 164, 0.8);
+            --bg-dark: #09111A;
+            --text-color: #333333;
+            --secondary-accent: #00FFC0;
+            --light-text: #F0F0F0;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+            color: var(--text-color);
+            background-image: url('backgroundimg.jpg');
+            background-size: 150%;
+            background-attachment: fixed;
+            background-position: center center;
+            background-color: rgba(0, 0, 0, 0.7);
+            background-blend-mode: darken;
+            scroll-behavior: smooth;
+        }
+
+        #navbar {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            background-color: var(--bg-dark);
+            width: 100%;
+            height: 60px;
+            color: antiquewhite;
+            justify-content: space-around;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+            position: relative;
+        }
+
+        #navbar div {
+            cursor: pointer;
+            padding: 0 10px;
+            transition: color 0.2s ease-in-out, transform 0.2s ease;
+        }
+
+        #navbar div:hover {
+            color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        #testList {
+            display: flex;
+            flex-direction: column;
+
+            gap: 10px;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+
+        .test-item-wrapper {
+            display: flex;
+            align-items: center;
+
+            width: 100%;
+            transition: all 0.5s ease-in-out;
+            margin: 0 auto;
+            background-color: #1A1A1D;
+            border-radius: 8px;
+            animation: cardanimation 1s ease-out both;
+            transition: all 0.5s ease-in-out;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(0, 255, 192, 0.6);
+            border: 1px solid rgba(0, 255, 192, 0.4);
+        }
+
+
+        .test-item-wrapper:nth-child(odd) {
+            justify-content: flex-start;
+        }
+
+        
+        .test-item-wrapper:nth-child(even) {
+            justify-content: flex-end;
+        }
+
+        .test-image {
+            width: 120px;
+          
+            height: 120px;
+           
+            overflow: hidden;
+            border-radius: 49%;
+          
+            margin: 0 30px;
+            
+            box-shadow: 0 0 0 5px var(--secondary-accent), 0 0 20px rgba(0, 255, 192, 0.8);
+            transition: transform 0.3s ease-out;
+            flex-shrink: 0;
+          
+        }
+
+        .test-image img {
+            width: 100%;
+            height: 130%;
+            object-fit: cover;
+            /* Ensures image covers the circle */
+            display: block;
+        }
+
+        /* Image Hover Effect */
+        .test-item-wrapper:hover .test-image {
+            transform: scale(1.1) rotate(5deg);
+            box-shadow: 0 0 0 8px var(--accent-color), 0 0 30px var(--accent-color);
+        }
+
+        /* --- TEST CARD STYLES --- */
+        .tests {
+            max-width: 650px;
+            width: 90%;
+            padding: 15px 40px;
+            border-radius: 8px;
+            background-color: #1A1A1D;
+            height: 30vh;
+            color: var(--light-text);
+
+            font-size: 1.05em;
+            line-height: 1.6;
+            animation: cardanimation 1s ease-out both;
+            transition: all 0.5s ease-in-out;
+        }
+
+        .tests:hover {
+            max-width: 750px;
+            width: 95%;
+            font-size: 1.10rem;
+            line-height: 1.8;
+            background: linear-gradient(135deg, rgba(44, 204, 164, 0.9), var(--secondary-accent));
+            color: var(--bg-dark);
+            box-shadow: 0 10px 30px var(--accent-color);
+            transform: scale(1.02);
+            /* Slight scale on hover */
+        }
+
+        @keyframes cardanimation {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            /* On smaller screens, stack the image and text vertically */
+            .test-item-wrapper {
+                flex-direction: column !important;
+                align-items: center;
+                justify-content: center !important;
+                gap: 20px;
+            }
+
+            .test-image {
+                order: 1;
+                /* Place image on top */
+                margin: 0;
+            }
+
+            .tests {
+                order: 2;
+                /* Place text below */
+                max-width: 100%;
+                width: 100%;
+                margin: 0 10px;
+            }
+
+            .tests:hover {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body id="main-body">
+    <div id="navbar">
+        <div><img src="small-logo.png" alt="logo" height="60px" width="100px" id="logo-dash"></div>
+        <div id="Appointment">New Appointment</div>
+        <div id="Management">Management</div>
+        <div id="Tests">Tests</div>
+        <div id="Registration">Registration</div>
+        <div id="Logout">Logout</div>
+    </div>
+    <div id="testList">
+        <div
+            style="text-align:center;color:#09111A;text-shadow:2px 2px 4px var(--secondary-accent);font-size:1.10rem;line-height:1.8;">
+            <h1>AVAILABLE TESTS</h1>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="bloodtest.jpg" alt="Blood Test Icon">
+            </div>
+            <div class="tests">
+                <h2>Blood Test</h2>
+                <h3>Operated by LabCorp</h3>
+                <p>A comprehensive blood test to analyze various health parameters.</p>
+                <h4>Price: $50</h4>
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="tests">
+                <h2>X-Ray</h2>
+                <h3>Operated by Radiology Inc.</h3>
+                <p>High-quality X-Ray imaging for accurate diagnosis of bone and joint conditions.</p>
+                <h4>Price: $100</h4>
+            </div>
+            <div class="test-image">
+                <img src="xray.jpg" alt="X-Ray Icon">
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="mri.jpg" alt="MRI Scan Icon">
+            </div>
+            <div class="tests">
+                <h2>MRI Scan</h2>
+                <h3>Operated by Imaging Solutions</h3>
+                <p>Advanced MRI scanning for detailed images of organs and tissues.</p>
+                <h4>Price: $500</h4>
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="tests">
+                <h2>COVID-19 Test</h2>
+                <h3>Operated by HealthFirst Labs</h3>
+                <p>Rapid and accurate testing for COVID-19 infection.</p>
+                <h4>Price: $75</h4>
+            </div>
+            <div class="test-image">
+                <img src="covid19.jpg" alt="COVID-19 Test Icon">
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="Cholestrol.jpg" alt="Cholesterol Test Icon">
+            </div>
+            <div class="tests">
+                <h2>Cholesterol Test</h2>
+                <h3>Operated by Wellness Labs</h3>
+                <p>Comprehensive cholesterol screening to assess heart health.</p>
+                <h4>Price: $40</h4>
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="tests">
+                <h2>Thyroid Function Test</h2>
+                <h3>Operated by Endocrine Labs</h3>
+                <p>Evaluation of thyroid hormone levels to diagnose thyroid disorders.</p>
+                <h4>Price: $60</h4>
+            </div>
+            <div class="test-image">
+                <img src="thyroid.jpg" alt="Thyroid Function Test Icon">
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="urine-analysis.jpg" alt="Urine Analysis Icon">
+            </div>
+            <div class="tests">
+                <h2>Urine Analysis</h2>
+                <h3>Operated by Diagnostic Labs</h3>
+                <p>Comprehensive urine analysis to detect various health conditions.</p>
+                <h4>Price: $30</h4>
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="tests">
+                <h2>Liver Function Test</h2>
+                <h3>Operated by Hepato Labs</h3>
+                <p>Assessment of liver health through a series of blood tests.</p>
+                <h4>Price: $70</h4>
+            </div>
+            <div class="test-image">
+                <img src="liver function.jpg" alt="Liver Function Test Icon">
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="kidney.jpg" alt="Kidney Function Test Icon">
+            </div>
+            <div class="tests">
+                <h2>Kidney Function Test</h2>
+                <h3>Operated by Nephro Labs</h3>
+                <p>Evaluation of kidney function through blood and urine tests.</p>
+                <h4>Price: $80</h4>
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="tests">
+                <h2>Allergy Test</h2>
+                <h3>Operated by Allergy Care</h3>
+                <p>Comprehensive testing to identify specific allergens causing reactions.</p>
+                <h4>Price: $120</h4>
+            </div>
+            <div class="test-image">
+                <img src="allergy.jpg" alt="Allergy Test Icon">
+            </div>
+        </div>
+
+        <div class="test-item-wrapper">
+            <div class="test-image">
+                <img src="vitaminD.jpg" alt="Vitamin D Test Icon">
+            </div>
+            <div class="tests">
+                <h2>Vitamin D Test</h2>
+                <h3>Operated by Nutri Labs</h3>
+                <p>Measurement of vitamin D levels to assess deficiency or sufficiency.</p>
+                <h4>Price: $45</h4>
+            </div>
+        </div>
+    </div>
+    <script>
+        const navItems = {
+            Appointment: "appointment.html",
+            Management: "management.html",
+            Tests: "tests.html",
+            Registration: "registration.html",
+            Logout: "index.html"
+        };
+
+        document.getElementById("logo-dash").addEventListener("click", () => {
+            window.location.href = "landingPage.html";
+        });
+
+        Object.entries(navItems).forEach(([id, href]) => {
+            const element = document.getElementById(id);
+            if (element) {
+                element.addEventListener("click", () => {
+                    window.location.href = href;
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

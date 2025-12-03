@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" type="image/x-icon" href="./logo/favicon.ico">
+    <link rel="stylesheet" href="appointment.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div id="navbar">
+        <div><img src="small-logo.png" alt="logo" height="60px" width="100px" id="logo-dash"></div>
+        <div id="Appointment">New Appointment</div>
+        <div id="Management">Management</div>
+        <div id="Tests">Tests</div>
+        <div id="Registration">Registration</div>
+        <div id="Logout">Logout</div>
+    </div>
+    <div id="page">
+        <div id="appointment-form">
+            <h2>New Appointment</h2>
+
+            <label for="department">Department:</label>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+             
+            </select>
+
+            <label for="appointment-date">Appointment Date:</label>
+            <input type="date" id="appointment-date" name="appointment-date" required>
+
+            <label for="doctor-name">Doctor Name:</label>
+            <select id="doctor-name" name="doctor-name" required>
+
+            </select>
+
+            <label for="patientId">Patient ID:</label>
+            <input type="text" id="patientId" name="patientId" required>
+
+            <div id="appointmentPatientDetails"></div>
+
+            <label for="reason">Reason for Visit:</label>
+            <textarea id="reason" name="reason" rows="4" required></textarea>
+
+            <button type="submit" id="ScheduleBtn">Schedule Appointment</button>
+        </div>
+    </div>
+</body>
+<script src="appointment.js">
+
+</script>
+
+</html>

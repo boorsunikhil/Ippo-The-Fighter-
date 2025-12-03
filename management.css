@@ -1,0 +1,178 @@
+:root {
+    --accent-color: rgba(44, 204, 164, 0.8);
+    --bg-dark: #09111A;
+    --text-color: #333333;
+    --light-bg: #f4f4f4;
+}
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    margin: 0;
+}
+
+body {
+    font-family: 'Roboto', 'Segoe UI', Arial, sans-serif;
+    color: #333333;
+    background-image: url('backgroundimg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: darken;
+    scroll-behavior: smooth;
+}
+
+#navbar {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    background-color: #09111A;
+    width: 100%;
+    height: 60px;
+    color: antiquewhite;
+    justify-content: space-around;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    position: relative;
+}
+
+#navbar div {
+    cursor: pointer;
+    padding: 0 10px;
+    transition: color 0.2s ease-in-out, transform 0.2s ease;
+}
+
+#navbar div:hover {
+    color: #249c7e;
+    transform: translateY(-2px);
+}
+/* Color Variables */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--light-bg); 
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--accent-color);
+    color: var(--bg-dark);
+    padding: 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.management-section {
+    background-color: #1a232e; /* A slightly lighter dark for contrast */
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+h2, h3 {
+    color: var(--accent-color);
+    border-bottom: 2px solid rgba(44, 204, 164, 0.3);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Forms and Inputs */
+.form-container input[type="text"], 
+.form-container input[type="number"] {
+    padding: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+    width: 200px;
+    background-color: var(--bg-dark);
+    color: var(--light-bg);
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    margin-right: 10px;
+}
+
+.accent-btn {
+    background-color: var(--accent-color);
+    color: var(--bg-dark);
+}
+
+.accent-btn:hover {
+    background-color: rgba(44, 204, 164, 1);
+}
+
+.secondary-btn {
+    background-color: #555;
+    color: var(--light-bg);
+}
+
+.secondary-btn:hover {
+    background-color: #777;
+}
+
+/* Doctor List Styling */
+#doctor-list {
+    list-style: none;
+    padding: 0;
+}
+
+#doctor-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: #2a3443;
+    border-radius: 4px;
+    color: var(--light-bg);
+}
+
+#doctor-list li button {
+    margin-left: 15px;
+    background-color: #cc4444; /* Red for remove */
+    color: var(--light-bg);
+}
+
+/* Bed Availability Styling */
+#bed-management p {
+    font-size: 1.1em;
+    padding: 5px 0;
+}
+
+#bed-management span {
+    font-weight: bold;
+    color: var(--accent-color);
+    font-size: 1.2em;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), var(--accent-color), rgba(0, 0, 0, 0));
+    margin: 30px 0;
+}
+
+@media (max-width: 490px) {
+    #navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+}

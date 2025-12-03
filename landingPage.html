@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing page</title>
+    <link rel="stylesheet" href="landing.css" >
+    
+    <link rel="icon" type="image/x-icon" href="./logo/favicon.ico">
+    
+</head>
+<body>
+    <div id="page">
+        <div id="navbar">
+            <div><img src="small-logo.png" alt="logo" height="60px" width="100px" style="overflow-y: hidden;" id="logo-dash"></div>
+            <div id="Appointment">New Appointment</div>
+            <div id="Management">Management</div>
+            <div id="Tests">Tests</div>
+            <div id="Registration">Registration</div>
+            <div id="Logout">Logout</div>
+        </div>
+        <div id="main-body">
+            <div style="display:flex;flex-direction: row;" id="heading">
+                <h1>TODAY APPOINTMENTS :    <button type="button" id="appointmentlistbtn"> 🔽</button></h1>
+            </div>
+            <div id="todayAppointmentlist"></div>
+        </div>
+    </div>
+</body>
+<script src="landing.js"></script>
+</html>
